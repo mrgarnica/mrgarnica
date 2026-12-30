@@ -26,6 +26,13 @@
 - Discovery intake
 - Booking — [book.garnicadesigns.com](https://book.garnicadesigns.com)
 
+### Studio systems
+
+- Garnica Designs site — [garnicadesigns.com](https://garnicadesigns.com)
+- Proposal / sign / pay flow
+- Intake — [intake.garnicadesigns.com](https://intake.garnicadesigns.com)
+- Booking — [book.garnicadesigns.com](https://book.garnicadesigns.com)
+
 ## Toolkit
 
 - Figma

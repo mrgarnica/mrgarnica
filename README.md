@@ -41,7 +41,6 @@
 - React
 - HTML/CSS
 - Framer
-- AI
 - Claude Code
 - Muse
 - Gemini

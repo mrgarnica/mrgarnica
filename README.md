@@ -42,6 +42,7 @@
 - HTML/CSS
 - Framer
 - AI
+- Claude Code
 
 ## Open to
 

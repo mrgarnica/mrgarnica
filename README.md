@@ -1,16 +1,41 @@
-## Hi there 👋
+# Jorge Garnica
 
-<!--
-**mrgarnica/mrgarnica** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Product Designer** · Garnica Designs · Anaheim
 
-Here are some ideas to get you started:
+13+ years of product design experience, including retention and checkout work at Spokeo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Portfolio: [jorge-garnica.com](https://jorge-garnica.com)
+- Studio: [garnicadesigns.com](https://garnicadesigns.com)
+- Book: [book.garnicadesigns.com](https://book.garnicadesigns.com)
+
+## Selected work
+
+### Product
+
+- Ember
+- Helm (private)
+
+### Prototyping & interaction
+
+- Animated showcase
+- Scroll prototype
+
+### Web & client work
+
+- Pizza menu
+- Discovery intake
+- Booking — [book.garnicadesigns.com](https://book.garnicadesigns.com)
+
+## Toolkit
+
+- Figma
+- Design systems
+- Prototyping
+- React
+- HTML/CSS
+- Framer
+- AI
+
+## Open to
+
+Open to senior product design roles and select client work.

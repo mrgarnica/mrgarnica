@@ -43,6 +43,11 @@
 - Framer
 - AI
 - Claude Code
+- Muse
+- Gemini
+- Cloudflare
+- Supabase
+- Adobe Suite
 
 ## Open to
 
